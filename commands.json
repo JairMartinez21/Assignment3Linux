@@ -1,0 +1,51 @@
+[
+  {
+    "Id": 1,
+    "Name": "ls",
+    "Category": "File System",
+    "Description": "Lists the files and directories within the current working directory.",
+    "Syntax": "ls -la"
+  },
+  {
+    "Id": 2,
+    "Name": "pwd",
+    "Category": "Navigation",
+    "Description": "Print Working Directory. Displays the full path of the current directory.",
+    "Syntax": "pwd"
+  },
+  {
+    "Id": 3,
+    "Name": "grep",
+    "Category": "Search",
+    "Description": "Global Regular Expression Print. Searches for a specific pattern of characters in a file.",
+    "Syntax": "grep 'search_term' filename.txt"
+  },
+  {
+    "Id": 4,
+    "Name": "chmod",
+    "Category": "Permissions",
+    "Description": "Change Mode. Changes the read, write, and execute permissions of files or directories.",
+    "Syntax": "chmod 755 script.sh"
+  },
+  {
+    "Id": 5,
+    "Name": "sudo",
+    "Category": "Privilege",
+    "Description": "SuperUser Do. Allows a permitted user to execute a command as the superuser (admin).",
+    "Syntax": "sudo apt-get update"
+  },
+  {
+    "Id": 6,
+    "Name": "mkdir",
+    "Category": "File System",
+    "Description": "Make Directory. Creates a new directory.",
+    "Syntax": "mkdir new_folder"
+  },
+  {
+    "Id": 7,
+    "Name": "top",
+    "Category": "System Info",
+    "Description": "Displays Linux processes and provides a dynamic real-time view of a running system.",
+    "Syntax": "top"
+  }
+]
